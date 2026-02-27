@@ -1,0 +1,90 @@
+/* Reset rapide */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  width: 100%;
+  /* pour que ca prenne tout la page */
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  /*la petite lumiere*/
+  position: sticky;
+  top: 0px;
+}
+
+.navbar {
+  max-width: 1200px;
+  /* permet de centrer  de gauche a droite */
+  margin: auto;
+  padding: 15px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo img {
+  height: 50px;
+  /* Ajuste selon ton logo */
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  font-size: 20px;
+}
+
+.nav-links a:hover {
+  color: #6383a4;
+  font-weight: bold;
+}
+
+.imgpres {
+  background-image: url("WhatsApp\ Image\ 2026-01-23\ at\ 15.09.27.jpeg");
+  width: auto;
+  height: 350px;
+  margin: auto;
+  padding: 340px;
+  margin-bottom: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+  background-size: cover;
+  /* L’image remplit le bloc */
+  background-position: center;
+  /* Centrée */
+  background-repeat: no-repeat;
+  /* Pas de répétition */
+}
+main {
+  grid-template-columns: 33% 33% 33%;
+}
+.serv {
+  margin: 20px;
+  display: grid;
+  border: solid 1px #666;
+  font-weight: bold;
+  grid-template-columns: 50% 50%;
+  width: 500px;
+}
+.serv:hover {
+  box-shadow: 0px 0px 10px black;
+}
+.serv img {
+  grid-column: span 2;
+  width: 400px;
+  height: 500px; /* fixe une hauteur uniforme */
+  object-fit: cover; /* recadre proprement sans déformer */
+  border-radius: 10px;
+}
